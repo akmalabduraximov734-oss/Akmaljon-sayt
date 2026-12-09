@@ -190,6 +190,7 @@ const MAVZULAR = {
           "izoh": ""
         }
            ]
+       }
         },
   "sport": {
     "nom": "Sport musobaqalari hisoboti",
