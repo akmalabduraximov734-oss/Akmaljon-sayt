@@ -165,8 +165,32 @@ const MAVZULAR = {
   "muzey": {
     "nom": "Muzey va ichki turizm",
     "tavsif": "Muzeylarga tashriflar va ichki turizm bo'yicha hisobotlar",
-    "hisobotlar": {}
-  },
+    "hisobotlar": {
+"2024-2025": [
+        {
+          "nom": "Muzey-Turizm_2024-2025-o'quv_yili_hisobot",
+          "pdf": "2024-2025-o'quv_yili_muzey_turizm.pdf",
+          "flipbook": "",
+          "izoh": ""
+ }
+             ],
+       "2025-2026": [
+        {
+          "nom": "Muzey-Turizm_2025-2026-o'quv_yili_hisobot",
+          "pdf": "2025-2026-o'quv_yili_muzey_turizm.pdf",
+          "flipbook": "",
+          "izoh": ""
+        }
+      ],
+        "2026-2027": [
+        {
+          "nom": "Muzey-Turizm_2026-2027-o'quv_yili_hisobot",
+          "pdf": "2026-2027-o'quv_yili_muzey_turizm.pdf",
+          "flipbook": "",
+          "izoh": ""
+        }
+           ]
+        },
   "sport": {
     "nom": "Sport musobaqalari hisoboti",
     "tavsif": "Institut va viloyat miqyosidagi sport musobaqalari bo'yicha hisobotlar",
